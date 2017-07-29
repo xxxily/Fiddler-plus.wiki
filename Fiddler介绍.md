@@ -30,7 +30,7 @@ Fiddler是位于客户端和服务器端的HTTP(s)代理，也是目前最常用
 ## Fiddler的工作原理
 Fiddler的本质是一个代理，既然是代理，也就是说：客户端的所有请求都要先经过Fiddler，然后转发到相应的服务器，反之，服务器端的所有响应，也都会先经过Fiddler然后发送到客户端。  
 当我们启用Fiddler之后，IE的http(s)代理会自动被设置为127.0.0.1:8888(之所以这么设置是因为Fiddler默认监听的是8888端口)， 所有http(s)会话的都会被Fiddler拦截，web客户端和服务器的请求如下所示：  
-![Fiddler](img/pic001.png)  
+![Fiddler](https://raw.githubusercontent.com/xxxily/Fiddler-plus/master/doc/img/pic001.png)  
 
 至于Fiddler为啥可以抓https包，其实是利用了类似`中间人攻击`的技术，所以开启https抓包的时候需要安装个证书。
 
